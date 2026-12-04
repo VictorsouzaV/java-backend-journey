@@ -14,11 +14,16 @@ Este repositório é o registro público da minha evolução como desenvolvedor 
 
 ## Roadmap
 
+### Estudando agora
+
 - Fundamentos de Java e Orientação a Objetos
 - Collections, Generics e Streams
 - Git, Maven/Gradle e boas práticas (Clean Code, SOLID)
-- Spring data JPA
 - Spring Boot e APIs REST
+
+### Próximos passos
+
+- Spring data JPA
 - Spring Security e JWT
 - Testes automatizados
 - Docker e CI/CD
@@ -27,4 +32,4 @@ Este repositório é o registro público da minha evolução como desenvolvedor 
 
 ## Contato
 
-Sugestões e dicas são muito bem-vindas! Fale comigo no [LinkedIn](https://www.linkedin.com/in/victor-de-souza-vicente-80843524a).
+Sugestões e dicas são muito bem-vindas! Fale comigo no [LinkedIn](www.linkedin.com/in/victor-de-souza-vicente).

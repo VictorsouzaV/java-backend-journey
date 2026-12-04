@@ -32,4 +32,4 @@ Este repositório é o registro público da minha evolução como desenvolvedor 
 
 ## Contato
 
-Sugestões e dicas são muito bem-vindas! Fale comigo no [LinkedIn](www.linkedin.com/in/victor-de-souza-vicente).
+Sugestões e dicas são muito bem-vindas! Fale comigo no [LinkedIn](https://www.linkedin.com/in/victor-de-souza-vicente).
